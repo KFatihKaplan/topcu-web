@@ -1,6 +1,6 @@
 # Gizlilik Politikası
 
-Son güncelleme: 19 Aralık 2026
+Son güncelleme: 21 Aralık 2026
 
 Top Scout, TigerByte Games tarafından sunulan bir futbol bilgi oyunudur. Bu metin, oyunu kullanırken hangi verilerin toplandığını, neden toplandığını ve hangi haklara sahip olduğunu anlatır. 6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) kapsamındaki aydınlatma metni olarak da geçerlidir.
 
@@ -15,7 +15,8 @@ E-posta: tigerbytegameapps@gmail.com
 - Misafir oturumu: Kayıt olmadan oynarsan sana kimliğini belirtmeyen rastgele bir oturum kimliği verilir. Misafir ilerlemesi cihazında tutulur; uygulamayı kaldırırsan ya da cihaz değiştirirsen geri getirilemez.
 - Oyun verileri: Dereceli puanın ve ligin, çevrimiçi maçlardaki cevapların ve sonuçların, coin bakiyen, kazandığın rozetler ve süsler, seçtiğin favori kulüp.
 - Diğer oyuncuların gördükleri: Kullanıcı adın, dereceli puanın, ligin, favori kulübün ve rozetlerin sıralamada ve çevrimiçi maçlarda diğer oyunculara görünür. E-posta adresin kimseye gösterilmez.
-- Satın alma kayıtları: Uygulama içi satın alma yaparsan aldığın ürün ve mağazanın verdiği işlem kaydı. Kart bilgilerin bize ulaşmaz; ödemeyi Google Play işler.
+- Satın alma kayıtları: Uygulama içi satın alma yaparsan aldığın ürün, mağazanın verdiği işlem kaydı ve aboneliğin bitiş tarihi. Satın almanın doğru hesaba işlenmesi için hesabının rastgele kimlik numarası Google Play'e iletilir. Kart bilgilerin bize ulaşmaz; ödemeyi Google Play işler.
+- Öneri ve şikâyetler: Ayarlar'dan bize yazdığın mesaj, hesabına bağlı olarak ve yalnızca okuyup yanıtlamak için saklanır.
 - Reklam verileri: Mobil uygulamada reklamları Google AdMob gösterir. AdMob reklam kimliğini, cihaz bilgilerini, IP adresini (yaklaşık konumu tahmin etmek için) ve reklamla etkileşimlerini toplayabilir.
 - Cihazında kalan veriler: Tek kişilik modlardaki ilerlemen, ayarların ve son maç geçmişin yalnızca cihazında tutulur; bize gönderilmez.
 - Hatırlatma bildirimleri: İzin verirsen günün bulmacası hatırlatması cihazında zamanlanır. Bunun için hiçbir sunucuya veri gönderilmez; bildirimi Ayarlar'dan kapatabilirsin.
@@ -44,7 +45,7 @@ Oyunu çalıştırmak için kullandığımız hizmet sağlayıcıların sunucula
 
 ## Saklama süresi
 
-- Hesap verileri: Hesabını silene kadar saklanır. Hesabını sildiğinde profilin, puanın, sıralamadaki yerin, coin bakiyen ve satın alma kayıtların kalıcı olarak silinir.
+- Hesap verileri: Hesabını silene kadar saklanır. Hesabını sildiğinde profilin, puanın, sıralamadaki yerin, coin bakiyen, öneri ve şikâyet mesajların ve satın alma kayıtların kalıcı olarak silinir.
 - E-postayla gelen silme talepleri: En geç 30 gün içinde yerine getirilir.
 - Çevrimiçi oda kayıtları: Maç bittikten kısa süre sonra, genellikle bir gün içinde silinir.
 - Misafir oturumu verileri: Talebin üzerine silinir.

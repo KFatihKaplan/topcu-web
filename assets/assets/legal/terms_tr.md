@@ -1,6 +1,6 @@
 # Kullanım Koşulları
 
-Son güncelleme: 19 Aralık 2026
+Son güncelleme: 21 Aralık 2026
 
 Bu koşullar, TigerByte Games tarafından sunulan Top Scout oyununu kullanımını düzenler. Oyunu kullanarak bu koşulları kabul etmiş olursun.
 
@@ -30,7 +30,11 @@ Coin, rozet ve süsler, oynayarak, reklam izleyerek ya da satın alarak edinilmi
 
 ## Satın almalar
 
-Uygulama içi satın almalar Google Play üzerinden yapılır ve Google Play'in ödeme ve iade kurallarına tabidir. Satın aldığın kalıcı özellikler hesabına bağlanır. Dijital içerik satın alındığı anda hesabına teslim edilir; bu nedenle, yasaların izin verdiği ölçüde, teslimden sonra cayma hakkı bulunmaz. Hesabın bu koşulların ihlali nedeniyle kapatılırsa, yasaların izin verdiği ölçüde iade yapılmaz. Yasaların tüketici olarak sana tanıdığı haklar saklıdır.
+Uygulama içi satın almalar Google Play üzerinden yapılır ve Google Play'in ödeme ve iade kurallarına tabidir. Satın aldığın coin paketleri ve Pro aboneliği hesabına bağlanır; satın almak için kayıtlı hesap gerekir. Dijital içerik satın alındığı anda hesabına teslim edilir; bu nedenle, yasaların izin verdiği ölçüde, teslimden sonra cayma hakkı bulunmaz. Hesabın bu koşulların ihlali nedeniyle kapatılırsa, yasaların izin verdiği ölçüde iade yapılmaz. Yasaların tüketici olarak sana tanıdığı haklar saklıdır.
+
+## Pro aboneliği
+
+Pro aylık ya da yıllık bir aboneliktir; abone olduğun sürece oyun aralarında reklam gösterilmez ve reklamla verilen ödüller reklam izlemeden gelir. Fiyat ve dönem satın almadan önce gösterilir. Abonelik, sen iptal etmedikçe her dönemin sonunda aynı süre için otomatik yenilenir ve ücret Google Play hesabından alınır. Aboneliğini dilediğin zaman Google Play › Abonelikler bölümünden iptal edebilirsin; iptal, ödediğin dönemin sonunda geçerli olur ve Pro o zamana kadar açık kalır. Uygulamayı silmek aboneliği iptal etmez. Abonelik fiyatını değiştirirsek Google Play seni önceden bilgilendirir. İadeler Google Play'in iade kurallarına göre yapılır.
 
 ## Reklamlar
 

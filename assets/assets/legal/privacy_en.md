@@ -1,6 +1,6 @@
 # Privacy Policy
 
-Last updated: 19 December 2026
+Last updated: 21 December 2026
 
 Top Scout is a football trivia game offered by TigerByte Games. This policy explains what data is collected when you use the game, why it is collected and what rights you have.
 
@@ -15,7 +15,8 @@ Email: tigerbytegameapps@gmail.com
 - Guest session: If you play without signing up, you get a random session ID that does not identify you. Guest progress is kept on your device; it cannot be restored if you uninstall the app or change devices.
 - Game data: Your ranked rating and league, your answers and results in online matches, your coin balance, the badges and cosmetics you earn, and the favourite club you pick.
 - What other players see: Your username, ranked rating, league, favourite club and badges are visible to other players on the leaderboard and in online matches. Your email address is never shown to anyone.
-- Purchase records: If you make an in-app purchase, the product you bought and the transaction record issued by the store. We never receive your card details; payment is handled by Google Play.
+- Purchase records: If you make an in-app purchase, the product you bought, the transaction record issued by the store and your subscription's expiry date. So that the purchase is credited to the right account, your account's random ID is passed to Google Play. We never receive your card details; payment is handled by Google Play.
+- Suggestions and complaints: Messages you send us from Settings are stored with your account, only so we can read and act on them.
 - Advertising data: In the mobile app, ads are served by Google AdMob. AdMob may collect your advertising ID, device information, IP address (to estimate your approximate location) and your interactions with ads.
 - Data that stays on your device: Your single-player progress, your settings and your recent match history are kept only on your device and are not sent to us.
 - Reminder notifications: If you allow them, the daily puzzle reminder is scheduled on your device. No data is sent to any server for this, and you can turn it off in Settings.
@@ -44,7 +45,7 @@ The service providers we use to run the game have servers outside Türkiye. Your
 
 ## Retention
 
-- Account data: Kept until you delete your account. When you delete it, your profile, rating, leaderboard entry, coin balance and purchase records are permanently removed.
+- Account data: Kept until you delete your account. When you delete it, your profile, rating, leaderboard entry, coin balance, feedback messages and purchase records are permanently removed.
 - Deletion requests sent by email: Completed within 30 days.
 - Online room records: Deleted shortly after a match ends, usually within a day.
 - Guest session data: Deleted on request.

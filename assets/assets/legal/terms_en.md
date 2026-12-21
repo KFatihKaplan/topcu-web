@@ -1,6 +1,6 @@
 # Terms of Service
 
-Last updated: 19 December 2026
+Last updated: 21 December 2026
 
 These terms govern your use of Top Scout, a game offered by TigerByte Games. By using the game you accept these terms.
 
@@ -30,7 +30,11 @@ Coins, badges and cosmetics, whether earned by playing, by watching ads or by pu
 
 ## Purchases
 
-In-app purchases are made through Google Play and are subject to Google Play's payment and refund rules. Permanent features you buy are linked to your account. Digital content is delivered to your account as soon as you buy it; to the extent the law allows, there is therefore no right of withdrawal after delivery. If your account is closed because you broke these terms, no refund is given, to the extent the law allows. Your statutory rights as a consumer are not affected.
+In-app purchases are made through Google Play and are subject to Google Play's payment and refund rules. Coin packs and the Pro subscription you buy are linked to your account; a registered account is required to buy. Digital content is delivered to your account as soon as you buy it; to the extent the law allows, there is therefore no right of withdrawal after delivery. If your account is closed because you broke these terms, no refund is given, to the extent the law allows. Your statutory rights as a consumer are not affected.
+
+## Pro subscription
+
+Pro is a monthly or yearly subscription; while you are subscribed, no ads are shown between games and rewards normally given for watching an ad arrive without one. The price and period are shown before you buy. Unless you cancel, the subscription renews automatically for the same period at the end of each period and is charged to your Google Play account. You can cancel anytime in Google Play › Subscriptions; cancellation takes effect at the end of the period you paid for, and Pro stays on until then. Uninstalling the app does not cancel the subscription. If we change the subscription price, Google Play will notify you in advance. Refunds are handled under Google Play's refund policy.
 
 ## Ads
 
