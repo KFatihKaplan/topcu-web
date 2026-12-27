@@ -1,6 +1,6 @@
 # Kullanım Koşulları
 
-Son güncelleme: 21 Aralık 2026
+Son güncelleme: 27 Aralık 2026
 
 Bu koşullar, TigerByte Games tarafından sunulan Top Scout oyununu kullanımını düzenler. Oyunu kullanarak bu koşulları kabul etmiş olursun.
 
@@ -14,19 +14,36 @@ Top Scout ücretsiz bir futbol bilgi oyunudur. Oyunda reklam gösterilir ve iste
 
 - Oyunu kullanmak için en az 13 yaşında olmalısın. Yaşadığın ülkede reşit değilsen oyunu velinin izniyle kullanmalısın.
 - Hesabının ve şifrenin güvenliğinden sen sorumlusun. Hesabını başkasına devredemez ya da satamazsın.
-- Kullanıcı adın, puanın ve ligin diğer oyunculara görünür.
+- Kullanıcı adın, puanın, ligin ve Taraftar Ligi'ndeki haftalık puanın diğer oyunculara; çevrimiçi durumun yalnızca arkadaşlarına görünür.
 - Misafir olarak oynarsan ilerlemen yalnızca cihazında tutulur; uygulamayı kaldırırsan kaybolur.
 - Kullanıcı adın hakaret, nefret söylemi ya da başkasını taklit içeremez. Uygunsuz adları değiştirebilir, gerekirse hesabı kapatabiliriz.
 
 ## Adil oyun
 
-Hile yapmak, otomatik araç kullanmak, hatalardan yararlanmak, sunucuyu ya da başka oyuncuları engellemeye çalışmak yasaktır. Bu kurallar çiğnenirse puanı ve coin bakiyesini sıfırlayabilir, hesabı askıya alabilir ya da kapatabiliriz. Bir yaptırımın hatalı olduğunu düşünüyorsan tigerbytegameapps@gmail.com adresine yazarak itiraz edebilirsin; 30 gün içinde yanıtlarız.
+Hile yapmak, otomatik araç kullanmak, hatalardan yararlanmak, sunucuyu ya da başka oyuncuları engellemeye çalışmak yasaktır. Birden çok hesapla ya da başka oyuncularla anlaşarak dereceli puan, Taraftar Ligi puanı, davet ödülü ya da coin toplamak da yasaktır.
+
+Bu kurallar çiğnenirse puanı ve coin bakiyesini sıfırlayabilir, haksız alınan ödülleri geri alabilir, hesabı askıya alabilir ya da kapatabiliriz. Bir yaptırımın hatalı olduğunu düşünüyorsan tigerbytegameapps@gmail.com adresine yazarak itiraz edebilirsin; 30 gün içinde yanıtlarız.
 
 Çevrimiçi maçlarda rakiplerin her zaman gerçek oyunculardır; sahte rakip kullanmayız.
 
+## Arkadaşlar ve davranış kuralları
+
+- Arkadaşlık isteklerini, maç davetlerini ve maç tepkilerini başkalarını rahatsız etmek için kullanamazsın. Taciz, tehdit, hakaret ve ısrarlı istek göndermek yasaktır.
+- İstek, arkadaş ve davet sayılarına sınır koyabiliriz.
+- Bir arkadaşını ya da sana istek göndereni Arkadaşlar ekranından engelleyebilirsin. Engellediğin oyuncu, engeli kaldırana kadar sana istek gönderemez ve seni maça çağıramaz; dereceli maçta yine karşılaşabilirsiniz.
+- Kurallara uymayan bir oyuncuyu ya da kullanıcı adını Ayarlar > Destek > Öneri ve şikâyet bölümünden ya da tigerbytegameapps@gmail.com adresine yazarak bildirebilirsin. Oyuncunun kullanıcı adını da yaz.
+
 ## Coin ve sanal öğeler
 
-Coin, rozet ve süsler, oynayarak, reklam izleyerek ya da satın alarak edinilmiş olsun, yalnızca oyun içinde kullanılır. Bunların mülkiyeti sana geçmez; sana yalnızca oyun içinde kullanman için sınırlı ve kişisel bir kullanım hakkı verilir. Gerçek para değeri taşımaz, nakde çevrilemez ve başkasına devredilemez. Oyun dengesini korumak için kazanç ve fiyatları değiştirebilir, hata ya da hile sonucu oluşan bakiyeleri düzeltebiliriz. Hesabını sildiğinde bunlar da silinir.
+Coin, rozet ve süsler, oynayarak, reklam izleyerek, ödül olarak ya da satın alarak edinilmiş olsun, yalnızca oyun içinde kullanılır. Bunların mülkiyeti sana geçmez; sana yalnızca oyun içinde kullanman için sınırlı ve kişisel bir kullanım hakkı verilir. Gerçek para değeri taşımaz, nakde çevrilemez ve başkasına devredilemez. Oyun dengesini korumak için kazanç ve fiyatları değiştirebilir, hata ya da hile sonucu oluşan bakiyeleri düzeltebiliriz. Hesabını sildiğinde bunlar da silinir.
+
+## Taraftar Ligi ve davet ödülleri
+
+Taraftar Ligi'nde kazandığın puanlar favori kulübünün haftalık toplamına yazılır. Hafta sonunda verilen ödülün koşulları uygulamada gösterilir; ödülü sonraki hafta bitmeden almazsan hakkın sona erer. Lig bir taraftar oyunudur; adı geçen kulüplerle bir bağı yoktur.
+
+Davet ödülü, davet ettiğin yeni oyuncu uygulamada gösterilen koşulları tamamlayınca verilir ve sayısı sınırlıdır. Kendi açtığın ikinci bir hesabı davet edemezsin.
+
+Bu ödüller sanaldır ve nakde çevrilemez. Ligin kurallarını, ödüllerini ve davet koşullarını değiştirebilir ya da bu özellikleri sona erdirebiliriz.
 
 ## Satın almalar
 
@@ -35,6 +52,8 @@ Uygulama içi satın almalar Google Play üzerinden yapılır ve Google Play'in 
 ## Pro aboneliği
 
 Pro aylık ya da yıllık bir aboneliktir; abone olduğun sürece oyun aralarında reklam gösterilmez ve reklamla verilen ödüller reklam izlemeden gelir. Fiyat ve dönem satın almadan önce gösterilir. Abonelik, sen iptal etmedikçe her dönemin sonunda aynı süre için otomatik yenilenir ve ücret Google Play hesabından alınır. Aboneliğini dilediğin zaman Google Play › Abonelikler bölümünden iptal edebilirsin; iptal, ödediğin dönemin sonunda geçerli olur ve Pro o zamana kadar açık kalır. Uygulamayı silmek aboneliği iptal etmez. Abonelik fiyatını değiştirirsek Google Play seni önceden bilgilendirir. İadeler Google Play'in iade kurallarına göre yapılır.
+
+Pro, oyundaki coin ile günlük olarak da açılabilir. Bu bir abonelik değildir; süresi dolunca kendiliğinden yenilenmez ve gerçek para alınmaz.
 
 ## Reklamlar
 
